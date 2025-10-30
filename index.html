@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sade Kripto Panosu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="header">
+        <h1>📈 Sade Kripto Piyasası Canlı Akış Paneli</h1>
+        <div class="header-info">
+            <span id="current-time">Yükleniyor...</span>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <div class="main-card-container">
+            <div class="coin-card main-btc" id="bitcoin">
+                <div class="coin-header">
+                    <h2>Bitcoin (BTC)</h2>
+                    <img src="https://assets.coingecko.com/coins/images/1/large/bitcoin.png" alt="BTC Logo" class="coin-logo">
+                </div>
+                <div class="price-section">
+                    <span class="main-price" id="BTC-price">Yükleniyor...</span>
+                    <span class="main-change" id="BTC-change">...</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="all-coins-grid" id="crypto-grid-container">
+            </div>
+    </div>
+
+    <div class="footer">
+        <p>İmza: ARK - Powered by Gemini</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

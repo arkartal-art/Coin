@@ -1,0 +1,147 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1a1a2e; /* Koyu Mavi Arka Plan */
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.header {
+    background-color: #16213e;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #0f3460;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2em;
+    color: #e94560; /* Kırmızı Vurgu */
+    font-weight: 900;
+}
+
+.header-info {
+    font-size: 1.2em;
+    color: #a0a0a0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-weight: 700;
+}
+
+.container {
+    max-width: 1400px; /* 5 sütunlu grid için ideal genişlik */
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* --- KART STİLLERİ --- */
+.coin-card {
+    background-color: #1f4287; /* Orta Koyu Mavi */
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s;
+    height: 100%;
+}
+
+/* 1. BTC ANA KART STİLİ */
+.main-card-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.main-btc {
+    width: 100%;
+    max-width: 450px; 
+    padding: 20px 25px;
+    background: linear-gradient(135deg, #f7931a, #ffbb00); /* BTC renkleri */
+    color: #1a1a2e;
+}
+
+.coin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.coin-logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.main-price {
+    font-size: 2.8em; /* Ana fiyat boyutu */
+    font-weight: 900;
+    display: block;
+    margin: 5px 0;
+}
+
+.main-change {
+    font-size: 1.4em;
+    font-weight: 900;
+}
+
+/* 2. 5 SÜTUNLU GRİD YAPISI (Tüm coinler buraya gelecek) */
+.all-coins-grid {
+    display: grid;
+    /* 5 sütunlu simetrik yapı */
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 15px;
+}
+
+.small-card {
+    background-color: #16213e;
+    border-left: 5px solid #e94560; /* Kırmızı sol çizgi vurgusu */
+}
+
+.small-card h2 {
+    font-size: 1.2em;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.grid-price {
+    font-size: 1.6em; 
+    font-weight: 700;
+    display: block;
+    margin: 5px 0;
+    word-break: break-all;
+}
+
+.grid-change {
+    font-size: 1.1em;
+    font-weight: 700;
+}
+
+
+/* --- FİYAT VE ANİMASYONLAR --- */
+.positive { color: #4cd964; font-weight: 900; } /* Yeşil */
+.negative { color: #ff3b30; font-weight: 900; } /* Kırmızı */
+
+.arrow { font-size: 0.9em; margin-right: 3px; vertical-align: middle; }
+
+/* Fiyat Animasyonları */
+@keyframes priceUp { from { background-color: rgba(76, 175, 80, 0.3); } to { background-color: transparent; } }
+@keyframes priceDown { from { background-color: rgba(255, 59, 48, 0.3); } to { background-color: transparent; } }
+
+.price-up { animation: priceUp 0.5s ease-out; }
+.price-down { animation: priceDown 0.5s ease-out; }
+
+/* Ses butonu kaldırıldığı için stil silindi */
+
+.footer {
+    position: fixed; 
+    bottom: 0; 
+    left: 0; 
+    background-color: #16213e;
+    color: #a0a0a0; 
+    padding: 8px 15px; 
+    font-size: 0.9em; 
+    border-top-right-radius: 10px;
+}
